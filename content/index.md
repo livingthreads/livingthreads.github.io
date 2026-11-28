@@ -2,7 +2,7 @@
 publish: true
 title: Living Threads
 created: 2026-07-20T17:46:54.477Z
-modified: 2026-11-28T19:18:46.169Z
+modified: 2026-11-28T21:37:14.515Z
 ---
 
 _dreams, reflections, and the patterns between_
@@ -62,7 +62,7 @@ Rather than presenting my full collection of dreams and reflections all at once,
 > Sometimes I feel called to make an edit or inject a standalone reflection in a more typical "blog post" fashion that might end up bridging different sections together, which is one reason why the name **Living Threads** does a good job of describing this project: the way these dreams and reflections relate back to each other feels very much alive, and to be able to leave loose ends or weave in new pieces as they naturally connect over time is such a joy.
 
 > [!example] **[[Human Design/|Human Design Geekery]]**
-> Since my interest in Human Design played a big part in contextualizing the [[Hot Dog Body|initial childhood dream]] that sparked the shift this project follows, it's also a big part of the way I felt drawn to contextualize the shift itself. In fact, in Human Design terms, much of this journey can be categorized as an example of "deconditioning." Without fail, when I try to include a _little_ bit of HD info to share these insights in my reflections, it ends up turning into a **lot**. I've decided to embrace it: when I have something HD-related to say inside my companion reflections, a link to [[HD Reflections/|a more full post]] will be included at the bottom of the reflection. If you'd like to read [[Human Design/|a more general primer on Human Design]] or take a look at [[My Human Design Chart|my chart]], you can do that too.
+> Since my interest in Human Design played a big part in contextualizing the [[Hot Dog Body|initial childhood dream]] that sparked the shift this project follows, it's also a big part of the way I felt drawn to contextualize the shift itself. In fact, in Human Design terms, much of this journey can be categorized as an example of "deconditioning." Without fail, when I try to include a _little_ bit of HD info to share these insights in my reflections, it ends up turning into a **lot**. I've decided to embrace it: when I have something HD-related to say inside my companion reflections, a link to [[Human Design/HD Reflections/|a more full post]] will be included at the bottom of the reflection. If you'd like to read [[Human Design/|a more general primer on Human Design]] or take a look at [[My Human Design Chart|my chart]], you can do that too.
 
 ---
 
@@ -78,5 +78,3 @@ The dream explorations here have been laid out in chronological stages. It all s
 - the shock response dream I had one day after interpreting the childhood dream and a reflection on that dream
 
 If reading through dreams in the full stage page is overwhelming to look at, **you can read through each posted dream individually, starting with [[Hot Dog Body]]**. There will be links at the bottom of the pages to the previous and next dreams in the progression. However, reading in this way may result in skipping past other relevant linked sections and posts, as the stage pages also serve as hubs for other reflections on the internal questions I was working through during that same time period.
-
----
