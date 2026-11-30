@@ -2,7 +2,7 @@
 publish: true
 permalink: dream-interpretation
 created: 2026-11-11T16:50:16.491Z
-modified: 2026-11-14T20:04:27.663Z
+modified: 2026-11-29T18:29:32.687Z
 ---
 
 # A Primer on Dream Interpretation
@@ -14,9 +14,9 @@ Right away, I'll say that the framework I use for dream interpretation comes fro
 - Her [blog](https://www.janeteresa.com/category/blog/), which is filled with insightful reflections on dreams and dreaming
 - Her [teaching courses](https://www.janeteresa.com/online-dream-interpretation-and-dream-therapy-courses/), for those interested in learning to interpret their own dreams
 
-Jane Teresa's signature work, which is applied after interpretation of a dream, is called Dream Alchemy: it's a method she's developed to intentionally spark a change in the unconscious limiting beliefs that a dream interpretation can identify, by working with the symbols of the dream in various ways. It's a powerful tool and I've engaged with it in the past; however, other than using my own improvised variation on this method with my [[Hot Dog Body|childhood dream]], Dream Alchemy doesn't feature in this project's dream journey. While I do think my improvised use of alchemy helped to kickstart my internal shift, I was more interested in observing my inner landscape as it changed than in guiding it consciously (a decision that, in hindsight, I believe is _very_ aligned with [[My Human Design Chart#My Chart|my design]]).
+Jane Teresa's signature work, which is applied after interpretation of a dream, is called [Dream Alchemy](https://www.janeteresa.com/dream-alchemy-course/): it's a method she's developed to intentionally spark a change in the unconscious limiting beliefs that a dream interpretation can identify, by working with the symbols of the dream in various ways. It's a powerful tool and I've engaged with it in the past; however, other than using my own improvised variation on this method with my [[Hot Dog Body|childhood dream]], Dream Alchemy doesn't feature in this project's dream journey. While I do think my improvised use of alchemy helped to kickstart my internal shift, I was more interested in observing my inner landscape as it changed than in guiding it consciously (a decision that, in hindsight, I believe is _very_ aligned with [[My Human Design Chart#My Chart|my design]]).
 
-Overall, I'd say that my own interest in dream interpretation is much more rooted in observation than application. Why do I interpret my dreams? It's the same reason I study Human Design: I'm interested in the inner workings of the human experience, and particularly in what becomes possible when those inner workings are met with compassionate equanimity. For the time being, that's all I really need it to be about.
+Overall, I'd say that my own interest in dream interpretation is much more rooted in observation than application. So, why do I interpret my dreams? It's the same reason I study Human Design: I'm interested in the inner workings of the human experience, and particularly in what becomes possible when those inner workings are met with compassionate equanimity. For the time being, that's all I really need it to be about.
 
 ---
 

@@ -2,7 +2,7 @@
 publish: true
 permalink: HD-discovery-story
 created: 2026-07-20T18:33:55.105Z
-modified: 2026-11-28T20:12:51.991Z
+modified: 2026-11-29T19:15:41.747Z
 ---
 
 # Discovering Human Design: a disconnect from my own design
@@ -13,11 +13,11 @@ This change in approach – from searching for answers to simply exploring my cu
 
 ---
 
-## The parts of [[My Human Design Chart#My Chart|my chart]] that felt hard to relate to:
+## The parts of my chart that initially felt hard to relate to:
 
 ### Splenic Authority
 
-"Authority" in Human Design describes the way a person's system is wired to make decisions. Splenic authority is one of the more mysterious and difficult to grasp, described as "quietly saying 'no' once before going silent" with many stories of people only learning to identify its signal retrospectively after they've ignored it and subsequently felt regret. Because it only really applies to in-the-moment decisions and is inherently intuitive vs. conventionally logical, it's very common for people with this authority to learn to steamroll over it with logic and practicality (which is absolutely a familiar description for me).
+"Authority" in Human Design describes the way a person's system is wired to make decisions. Splenic authority, for me, was one of the more mysterious and difficult to grasp, described as "quietly saying 'no' once before going silent" with many stories of people only learning to identify its signal retrospectively after they've ignored it and subsequently felt regret. Because it only really applies to in-the-moment decisions and is inherently intuitive vs. conventionally logical, it's very common for people with this authority to learn to steamroll over it with logic and practicality (which is absolutely a familiar description for me).
 
 ### Line 3 Profile
 
@@ -25,7 +25,7 @@ My profile is 3/6, commonly called "The Martyr/Role Model" profile. Line 3 is ab
 
 ### 10–20 Channel
 
-One of the two channels present in my chart is 10–20 "The Channel of Awakening." This channel in particular was one of the aspects of my chart that I felt a disconnect from when starting my learning: while it carries a theme of having a strong connection to the cultivation of self-love (a topic which I do feel has become core to me for several years now), that self-love is expressed through what is most succinctly described as a wiring to be myself in the moment without justification, which felt _extremely_ hard to relate to for pretty much as far back as I could remember.
+One of the two channels present in my chart is 10–20, "The Channel of Awakening." This channel in particular was one of the aspects of my chart that I felt a disconnect from when starting my learning: while it carries a theme of having a strong connection to the cultivation of self-love (a topic which I do feel has become core to me for several years now), that self-love is expressed through what is most succinctly described as a wiring to be myself in the moment without justification, which felt _extremely_ hard to relate to for pretty much as far back as I could remember.
 
 ---
 
@@ -37,4 +37,4 @@ At face value, without knowing anything about my own lived experience, these par
 
 In short: someone who is more spontaneous and less concerned with outcome than I felt I was. I felt better characterised by caution and overthinking and inhibition, but my chart looked like someone whose life felt _uncomplicated_ to live.
 
-Now that I have a deeper understanding of chart mechanics in general, I can see a lot of clues as to why acting authentically and spontaneously may have felt socially challenging for me growing up. I actually think that on some level I was always going to take my time arriving at mental ease rather than living it from the start, but [[Hot Dog Body|the dream I interpreted]] showed me such a particular origin of distortion to my 10–20 channel that it was clear to me on reflection exactly how far-reaching that distortion went, and how detached from the flow of my design everything after really became.
+Now that I have a deeper understanding of chart mechanics in general, I can see a lot of clues as to why acting authentically and spontaneously may have felt socially challenging for me growing up. I actually think that on some level I was always going to take my time arriving at mental ease rather than living it from the start, but [[Hot Dog Body|the dream I interpreted]] showed me _such_ a particular origin of distortion to my 10–20 channel that it was clear to me on reflection exactly how far-reaching that distortion went, and how detached from the natural flow of my design everything after really became.

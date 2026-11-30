@@ -2,7 +2,7 @@
 publish: true
 permalink: HD-themes-in-childhood-dream
 created: 2026-11-12T19:40:39.293Z
-modified: 2026-11-28T20:20:39.592Z
+modified: 2026-11-30T17:52:34.318Z
 ---
 
 # The parts of my chart that "[[Hot Dog Body]]" highlighted:
@@ -20,11 +20,11 @@ Right away, to recognize that the dream is reflecting a survival decision to bas
 >
 > One more conscious way that I think present-moment expression has shown up for me is through self-allegiant stubbornness. I have never been shy about refusing to participate in things that simply don't interest me and am largely impervious to peer pressure, though this stubbornness could sometimes mask my inhibition for things that I might have otherwise felt curious to try. I used to lie awake at night thinking about how if I could somehow stop feeling so afraid to _try_ things – to take a chance, to get things wrong, to look foolish – life would feel so much easier and I wouldn't feel so forgettable. It was not an empowering way to feel and frankly, it was exhausting.
 >
-> Another interesting effect of inhibiting my present-moment expression was that I still wanted to express myself in a way the people in my life could see. Writing about my thoughts and feelings online (much like this) became a bit of a lifeline in my teenaged years. The difference now though, a year after interpreting this childhood dream, is that my writing is simply a skill I've developed rather than a necessary outlet.
+> Another interesting effect of inhibiting my present-moment expression was that I still wanted to express myself in a way the people in my life could see. Writing about my thoughts and feelings online (much like this) became a bit of a lifeline in my teenage years. The difference now though, a year after interpreting this childhood dream, is that my writing is simply a skill I've developed rather than a necessary outlet.
 
 #### The most standout thing of all:
 
-In recognizing a self-imposed disconnect between my authentic behaviour and visibility of that behaviour, I was able to then see a ripple effect through other parts of my design: specifically, [[Discovering Human Design|the very parts of my chart that had felt so unrelatable to me when I first laid eyes on it.]]
+In recognizing a self-imposed disconnect between my authentic behaviour and visibility of that behaviour, I was able to then see a ripple effect through other parts of my design: specifically, [[Discovering Human Design#The parts of my chart that initially felt hard to relate to|the very parts of my chart that had felt so unrelatable to me when I first laid eyes on it.]]
 
 ---
 
@@ -55,7 +55,7 @@ An important distinction though is that recognition is not the same as attention
 
 A lifelong hobby of mine is sewing. I enjoy working with fabric, piecing things together, and watching garments take shape. I like deepening my relationship with my machine, understanding its quirks and learning to work together with it to sharpen my skills. It has been suggested by many people that I could charge money for hem jobs and alterations, and for years, I have been asked to make custom garments and projects for others. I have gotten so much positive attention for this skillset that for a while, I thought it meant I _should_ be throwing myself into it. Truthfully though, just behind the initial flattery, every request is drenched in obligation and feels incredibly heavy and dull: that's just not what sewing is for me. On the flip side, my partner once told me that he loved that I was a "whole, entire person" and as simple as that was, I felt it light me up from the inside: **all I have ever wanted is to be recognized for the depth and complexity of my experience and the way it shapes how I see the world.**
 
-Searching for recognition has also taught me what misrecognition feels like: I've unfortunately misinterpreted polite social interactions for genuine interest in my deeper self more times than I can count. My need for recognition of my authentic self has been so desperately high that I seem to be extra susceptible to falling for this over and over again, offering up the most vulnerable parts of myself unprompted and feeling acutely rejected when this is met with a lukewarm response. This is exactly the kind of situation the Projector strategy to "wait for the invitation" is there to protect against: it is probably my best (and most painful) personal example of learning that **recognition is a _prerequisite_ for true invitation**, and that attention alone is something else entirely.
+Searching for recognition has also taught me what misrecognition feels like: I've unfortunately misinterpreted polite social interactions for genuine interest in my deeper self more times than I can count. My need for recognition of my authentic self has been so desperately high that I seem to be extra susceptible to falling for this over and over again, offering up the most vulnerable parts of myself unprompted and feeling acutely rejected when this is met with a lukewarm response. In its own way, this kind of social example has helped me understand what the Projector strategy to "wait for the invitation" is getting at: it is probably my best (and most painful) personal example of learning that **recognition is a _prerequisite_ for true invitation**, and that attention alone is something else entirely. My energy is simply better reserved for genuinely receptive situations.
 
 > [!summary] Projector (mis)recognition through the lens of my childhood
 > When I was a kid and the attention I was getting for my exploratory interests and aptitudes was converted into invitations I couldn't turn down, time on my own became important in a way it might not have been in my earliest years. Learning to present as unremarkable made receiving unwanted attention much less likely, which meant that developing my inner world and real interests became a private endeavour that I could selectively choose to share if and when I felt ready. The biggest problem, though, is that choosing to share still felt like a risk:
@@ -69,4 +69,4 @@ Searching for recognition has also taught me what misrecognition feels like: I'v
 
 ## Summing it up
 
-There are certainly other Human Design factors that I'm sure contributed to the "why" of the dream and its resulting effects (Splenic safety instinct, interruption of Innocence motivation, and Mountains environment's preference for observing before participating all come to mind), but I'm sure I've written more than enough already to convey what I was suddenly able to see from my own interpretation: **this childhood dream is reflecting a very Projector-coded protective measure around my natural self-expression.**
+There are certainly other Human Design factors that I'm sure contributed to the "why" of the dream and its resulting effects (Splenic safety instinct, interruption of Innocence motivation, and Mountains environment's preference for observation before choosing participation all come to mind), but I'm sure I've written more than enough already to convey what I was suddenly able to see from my own interpretation: **this childhood dream is reflecting a very Projector-coded protective measure around my natural self-expression.**

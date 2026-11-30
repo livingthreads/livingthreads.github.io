@@ -2,7 +2,7 @@
 publish: true
 permalink: realization-and-shock
 created: 2026-10-13T03:07:46.617Z
-modified: 2026-11-14T20:44:51.539Z
+modified: 2026-11-29T18:47:41.959Z
 ---
 
 # "Wait... have I been cut off from my own natural way of being since I was a kid?"
@@ -84,7 +84,7 @@ What's interesting is that I've had an awareness of this kind of self-inhibiting
 ---
 
 > [!check] Working with the dream: Improvised Alchemy
-> I felt such a deep compassion for my younger self in that realization and I decided I wanted to work with the dream symbols, both to put the violence of the dream to rest, and to begin to find a way forward from acknowledging what I'd endured. I did this through a sort of makeshift adaptation of a process called Dream Alchemy (coined by dream analyst [Jane Teresa Anderson](https://www.janeteresa.com/)): essentially, using the symbols from the dream to visualize a resolution that supports integration.
+> I felt such a deep compassion for my younger self in that realization and I decided I wanted to work with the dream symbols, both to put the violence of the dream to rest, and to begin to find a way forward from acknowledging what I'd endured. I did this through a sort of makeshift adaptation of a process called [Dream Alchemy](https://www.janeteresa.com/dream-alchemy-course/) (coined by dream analyst and indeed, dream alchemist [Jane Teresa Anderson](https://www.janeteresa.com/)): essentially, using the symbols from the dream to visualize a resolution that supports integration.
 >
 > Recognising that this had been with me for so long, and that I had built an internal framework to navigate around that split, I think I knew that totally healing or reversing the cut wasn't an option: instead, I worked with the symbols to stitch the cut closed as a decoration. The ultimate goal was to let my young self work on her own body at her own pace, giving her agency where she'd had none before.
 >
@@ -113,7 +113,7 @@ What's interesting is that I've had an awareness of this kind of self-inhibiting
 > - Something about building a tall tower of objects outside as a test or tribute or offering.
 
 > [!summary]- My thoughts on "Alien Invasion"
-> This entire night of dreams felt unstoppably frightening and ungrounded, but what was really happening here was enormously reflective. First a forceful upheaval (tornado) reveals an alien presence. Then old scenarios similar to those in my childhood dream start playing out under that heading:
+> This entire night of dreams felt unstoppably frightening and ungrounded, but what was really happening here was enormously reflective. First a forceful upheaval (a tornado; my realization about the old dream) reveals an alien presence. Then old scenarios similar to those in my childhood dream start playing out under that heading:
 >
 > - The window that I can't close echoes the feeling of not being able to hold a boundary that feels crucial
 > - Preparing the high-stakes lunch mirrors feeling forced to perform under pressure
