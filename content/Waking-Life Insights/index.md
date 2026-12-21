@@ -2,10 +2,8 @@
 publish: true
 permalink: waking-life-insights
 created: 2026-12-20T00:38:14.143Z
-modified: 2026-12-20T19:26:22.866Z
+modified: 2026-12-21T17:13:49.970Z
 ---
-
-# Waking-Life Insights
 
 Something I notice as I read through the dreams collected here is that right from the start, even in the early shock phase when the realization took hold that [[Realization & Shock#"Wait... have I been cut off from my own natural way of being since I was a kid?"|I was operating from a set of rules that weren't my own]], _I never saw my own journey as invalid_.
 

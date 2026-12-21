@@ -2,10 +2,8 @@
 publish: true
 permalink: stage-2
 created: 2026-11-14T20:07:08.691Z
-modified: 2026-12-21T17:00:55.143Z
+modified: 2026-12-21T17:13:38.381Z
 ---
-
-# Stage 2 – Deconstruction & Disengagement
 
 You may remember that [[Realization & Shock|Stage 1]] really only contained two dream recollections, and [[Hot Dog Body|one of those was from when I was a kid]]. Honestly, Stage 2 began _really_ quickly after my [[Alien Invasion|Alien Invasion dream]] (literally the next night) and when you read through [[A New Start with an Old Caretaker|the first dream in here]], you'll understand why these belong in a whole other section.
 

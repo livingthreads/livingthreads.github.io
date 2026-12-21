@@ -2,7 +2,7 @@
 publish: true
 permalink: full-moon-reflection
 created: 2026-12-19T05:23:45.689Z
-modified: 2026-12-20T22:27:12.362Z
+modified: 2026-12-21T17:31:01.909Z
 ---
 
 After discovering Human Design during my [[Full Stop]], my 2025 was a year filled with curiosity, constant learning, and private experimentation. It's like once I applied [[Why Not Both|"why not both"]] to the [[Human Design/|premise of Human Design itself]], effectively releasing a need to "believe" in it in order to find it fascinating, I became open to playing with a lot of concepts to which I might otherwise have stayed very resistant (even if I wasn't quite comfortable sharing those curiosities yet).
@@ -17,7 +17,7 @@ In September, during the lunar eclipse in Pisces, I took a small-but-noticeable 
 
 Instead, what happened was that I had a very simple and remarkably pleasant night in my own company in a way that made me feel like I was fluidly connecting to all of myself: I was especially able to notice [[Recognizing my Splenic Authority#"Does This Have Juice?"|splenic cues to stop or change activities]], I was extremely tuned into my present moment, I felt playful and did not experience any inhibition of thoughts or actions, [[It's Just Ice Cream|I found my solemn preparation for the night to be very funny]], and I perceived joy as a constant undercurrent to all life. This last part felt like an important lesson and I have not forgotten it, even if it doesn't show up the same way for me sober.
 
-There was also a sense at times of a simple clarity that was both new and familiar, like getting back on a path I'd forgotten about, with this undercurrent of joy serving as an access point. In the back of my mind, I imagined that this whole experience was what having full conscious access to [[My Human Design Chart|the design (red) half of my chart]] must be like.
+There was also a sense at times of a simple clarity that was both new and familiar, like getting back on a path I'd forgotten about, with this undercurrent of joy serving as an access point. In the back of my mind, I imagined that this whole experience was what having full conscious access to [[My Human Design Chart#My Chart|the design (red) half of my chart]] must be like.
 
 I eventually did do some reflective journalling that night and one thing I wrote strikes me now as the perfect description of my experience:
 _"My lessons: presence. depth of emotions. joy underneath it all. awe and levity all mixed together. I love that I already knew this in my thinking brain but now I KNOW it. and it wasn't some big realization I built to, it was just there for me to uncover all at once. A big blanket lifted off of a hiding child, dissolved into laughter."_

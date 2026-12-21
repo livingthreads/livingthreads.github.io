@@ -2,7 +2,7 @@
 publish: true
 permalink: deconstruction-and-disengagement-1
 created: 2026-10-13T03:09:27.263Z
-modified: 2026-12-21T03:37:18.658Z
+modified: 2026-12-21T17:34:58.913Z
 ---
 
 # Unhooking from my learned framework, clearing room for reconnection to my own process
@@ -50,8 +50,7 @@ modified: 2026-12-21T03:37:18.658Z
 
 ## A Reflective Interlude
 
-> [!question] Questioning timing:
-> ![[Why Now#Why Now?]]
+![[Why Now#Why Now?]]
 
 ---
 
@@ -123,7 +122,7 @@ modified: 2026-12-21T03:37:18.658Z
 > > [!example] Exploring an identity shift around an old felt obligation to problem-solve socially
 > > I had been studying the concept of the Saturn Return through a Human Design lens and in particular, was struck by how individual an experience it is for each person. Even more significantly, I realized how deeply important it is for each person to navigate this time in their life in their own way. This gave me a mini identity crisis moment that brought an internalized belief I'd been holding to the surface: I had been operating under the belief that my own lived wisdom was universal and that using it to guide others compassionately was the only real way my interactions held value.
 > >
-> > Suddenly being faced with the realization that the things I've learned are primarily about my own life, and that the wisdom I've gained about certain things not only might not resonate for others but could actually steer them _away_ from their own path, was difficult to encounter. I had some complicated feelings around witnessing others in difficult places and feeling trapped between either tampering in their lives and distracting them from their own lessons, or enabling their suffering by withholding wisdom that I still felt could help them. It was a very lonely feeling that all came back to me and my own sense of value: "if my value isn't in fixing, then what is it?"
+> > Suddenly being faced with the realization that the things I've learned are primarily about my own life, and that the wisdom I've gained about certain things not only might not resonate for others but could actually steer them _away_ from their own path if taken as advice, was difficult to encounter. I had some complicated feelings around witnessing others in difficult places and feeling trapped between either tampering in their lives and distracting them from their own lessons, or enabling their suffering by withholding wisdom that I still felt could help them. It was a very lonely feeling that all came back to me and my own sense of value: "if my value isn't in fixing, then what is it?"
 >
 > After this dream, especially as it came so shortly after the chrysalis dream, I made the conscious decision to socially withdraw a bit while I kept moving through my internal reorganization (as much as I could while still hosting a party and visiting family, anyway). This didn't feel like a reactive pulling away from others so much as a dedication to the incredibly personal and internal nature of my process.
 >
@@ -143,7 +142,7 @@ modified: 2026-12-21T03:37:18.658Z
 >
 > The person in this dream whose dad I'd killed is someone who I consider the linchpin of the social group I'd been primarily inhabiting: I was only invited into their carefully curated circle based on their approval and they hold the power to revoke that invitation at any time (not that I really think they would). This dream's meaning would not be so apparent if I didn't share this detail, because it absolutely is about social belonging and the dilemma of having been invited into a circle based on an identity that, at the time of this dream, I was beginning to realize does not truly define me.
 >
-> The implied murder I've committed is essentially a vehicle for the sentiment of "you're not who I thought you were":
+> The implied murder I've committed is essentially a vehicle for the sentiment of **"you're not who I thought you were"**:
 >
 > - The fact that it was this person's father I'd killed makes that sentiment impossible for them to take lightly, especially since I think the father represents the whole social belonging structure itself.
 > - Being discovered as the culprit would be equivalent to having my internal shift away from implicit social contract (and toward self-directed decisions) be brought to light and used as a legitimate reason to cast me out.
