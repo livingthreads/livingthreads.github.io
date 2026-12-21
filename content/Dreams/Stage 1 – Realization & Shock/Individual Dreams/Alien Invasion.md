@@ -2,7 +2,7 @@
 publish: true
 permalink: alien-invasion
 created: 2026-11-08T04:45:31.234Z
-modified: 2026-11-14T20:05:37.573Z
+modified: 2026-12-21T01:14:45.316Z
 ---
 
 ![[Realization & Shock#Night of 2 December 2025]]

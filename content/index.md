@@ -1,15 +1,18 @@
 ---
 publish: true
+permalink: main
 title: Living Threads
 created: 2026-07-20T17:46:54.477Z
-modified: 2026-11-28T21:37:14.515Z
+modified: 2026-12-21T03:46:58.063Z
 ---
 
 _dreams, reflections, and the patterns between_
 
 ### What is this project?
 
-Over the first half of 2026, I went through a massive internal shift. It was a fascinating experience to live through and, perhaps because this shift was triggered by [[Realization & Shock|interpreting an old childhood dream]], I followed its progression in real time by paying special attention to my dream content for about seven months. The result is that I now have a sprawling collection of dreams and reflective writings – both from the dates given on the dream recollections and from roughly "now" as they are posted here – that essentially tell the story of what I've been referring to privately as my "reintegration phase": a coming home to myself. It's part memoir, part journal, and part observational notes.
+Over the first half of 2026, I went through a massive internal shift. It was a fascinating experience to live through and, perhaps because this shift was triggered by [[Realization & Shock|interpreting an old childhood dream]], I followed its progression in real time by paying special attention to my dream content for about seven months. The result is that I now have a sprawling collection of dreams and reflective writings – both from the dates given on the dream recollections and from roughly "now" as they are posted here – that essentially tell the story of what I've been referring to privately as my "reintegration phase": a coming home to myself.
+
+**This project is part memoir, part journal, and part observational notes. It's a love letter to myself that has naturally grown into something expansive which I simply wish to share.**
 
 Rather than presenting my full collection of dreams and reflections all at once, I'm opting to share them in sections as I revisit and complete them, at my own leisure. There is no set timeline to completion, but I do feel confident that they will all be here to read, eventually. This site itself is also likely to evolve in terms of functionality and content over time. If you would like to be notified when new instalments are posted, you can sign up for my mailing list.
 
@@ -26,7 +29,7 @@ Rather than presenting my full collection of dreams and reflections all at once,
 >
 > **If our paths have ever crossed, you've touched my life and have given shape to the dreams I've had and the reflections I've written.**
 >
-> Then again, maybe we've never met at all! In any case, you're here reading this now and to me, that feels incredibly special.
+> Then again, maybe we've never met at all! In any case, you're here reading this now and to me, that feels incredibly special: **to read what I've written here is to know me better than any set of descriptive labels could possibly convey.**
 
 > [!hint]- Acknowledgements
 > Before sharing, I want to acknowledge the influences and resources I leaned on through this process. Though ultimately self-guided, my process was given a speed boost through a combination of two sets of guiding tools:
@@ -34,7 +37,7 @@ Rather than presenting my full collection of dreams and reflections all at once,
 > 1. **The dream interpretation framework provided by dream analyst [Jane Teresa Anderson](https://www.janeteresa.com/)**, whose long-running podcast, The Dream Show, first grabbed my interest in 2023. Jane Teresa has [a set of self-paced online courses](https://www.janeteresa.com/online-dream-interpretation-and-dream-therapy-courses/) where she shares her process, and it is from listening to her podcast and completing the first two of her courses that I have learned to recognise the particular way my own dreams reflect the landscape of my inner world.
 > 2. **A custom GPT trained on Human Design by self-styled "Human Design Goblin" [Fiona Wong of The Wild Pixel](https://thewildpixel.com/)**, a tool I picked up on a curious and somewhat skeptical whim when she offered it in late 2025 for a very low price. It immediately showed its value to me as a way to explore nuanced questions about [[Human Design/|Human Design]], a system whose mechanics I've been learning, which would have been _extremely_ difficult to answer deeply anywhere else. Having access to this GPT has felt a bit like talking to myself (which is how I process a lot of ideas), only that other "self" is steeped in HD knowledge. It could provide a perspective on any scenario I might wish to explore through the lens of [[My Human Design Chart|my own design]] in a way that deepens not only my understanding of the system itself, but my appreciation for my own unique experience of life.
 >
->    _(**A note about the HD Companion AI:** ChatGPT's decision to retire custom GPTs means this particular tool is unfortunately at the end of its lifetime)_
+>    _(**A note about the HD Companion AI:** OpenAI's decision to retire custom GPTs means this particular tool is unfortunately at the end of its lifetime)_
 >
 > It was an experimental combination of these two things – [[Realization & Shock|practicing my interpretation skills on a childhood dream through a lens of Human Design within the container of the AI chat]] – that made something click for me. My interpretation (which at that point relied more rigidly on reading the symbolism than the more intuitive approach I'm drawn to now) showed me something that Human Design knowledge had given me a secondary way to describe, and that description floored me. That moment was the entry point to the entire "reintegration" process, and it's hard to say when I might have naturally reached this point without the help of either influence: I am beyond grateful for this intersection of concepts and for the people who made this intersection possible for me.
 
@@ -58,7 +61,7 @@ Rather than presenting my full collection of dreams and reflections all at once,
 > [!abstract] Companion Reflections
 > Alongside each dream is a reflection on my interpretation of that dream, sometimes referencing previous dreams or emerging patterns I may have noticed in hindsight. I've nested these types of reflections in foldable "callouts": just tap the arrow to read my thoughts, or leave these closed to practice your own interpretation skills, if you like.
 
-> [!NOTE] Standalone Reflections
+> [!NOTE] **[[Waking-Life Insights/|Standalone Reflections]]**
 > Sometimes I feel called to make an edit or inject a standalone reflection in a more typical "blog post" fashion that might end up bridging different sections together, which is one reason why the name **Living Threads** does a good job of describing this project: the way these dreams and reflections relate back to each other feels very much alive, and to be able to leave loose ends or weave in new pieces as they naturally connect over time is such a joy.
 
 > [!example] **[[Human Design/|Human Design Geekery]]**

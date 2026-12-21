@@ -2,7 +2,7 @@
 publish: true
 permalink: HD-discovery-story
 created: 2026-07-20T18:33:55.105Z
-modified: 2026-11-29T19:15:41.747Z
+modified: 2026-12-20T21:40:38.757Z
 ---
 
 # Discovering Human Design: a disconnect from my own design
@@ -32,7 +32,7 @@ One of the two channels present in my chart is 10–20, "The Channel of Awakenin
 At face value, without knowing anything about my own lived experience, these parts of my chart read as someone who is:
 
 - wired to participate in aligned experiences without a second thought
-- capable of quickly detecting misaligned or poorly timed opportunities; not wasting energy on things that don't matter
+- capable of quickly detecting when an experience or opportunity is misaligned or poorly timed, and changing course rather than continuing to waste energy on such things past that point
 - naturally inclined to experiment with ideas rather than simply intellectualize them
 
 In short: someone who is more spontaneous and less concerned with outcome than I felt I was. I felt better characterised by caution and overthinking and inhibition, but my chart looked like someone whose life felt _uncomplicated_ to live.

@@ -2,7 +2,7 @@
 publish: true
 permalink: realization-and-shock
 created: 2026-10-13T03:07:46.617Z
-modified: 2026-11-29T18:47:41.959Z
+modified: 2026-12-21T02:44:26.191Z
 ---
 
 # "Wait... have I been cut off from my own natural way of being since I was a kid?"
@@ -125,3 +125,7 @@ What's interesting is that I've had an awareness of this kind of self-inhibiting
 > The building of the tower was interesting and a little less obvious to me. I was collecting objects and stacking them somewhat experimentally, even in the dream not quite sure if I was doing it right or what I was aiming for, but knowing that it was being judged and scored. The feeling was less about an existential fear of failing (like with the lunch prep) and more about uncertainty and having no idea which choices would earn or lose me points. It felt important in a different way than the other pieces, and if I had to sum it up in a sentence, it might be: "is what I've collected here enough for me to progress?"
 >
 > Looking back at the nature of this night of dreams and knowing where I was headed in the nights to come makes me think building the tower was a simple self-test of initiation: had I gotten what I needed from the dream to move on to the next step? Though in the dream I never discovered my final score, I can safely assume in hindsight that undoubtedly, I had passed.
+
+---
+
+[[Deconstruction & Disengagement – Part 1|Stage 2 – Deconstruction & Disengagement (Part 1) 🠆]]

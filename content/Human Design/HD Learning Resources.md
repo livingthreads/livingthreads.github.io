@@ -2,16 +2,12 @@
 publish: true
 permalink: HD-resources
 created: 2026-11-02T04:34:07.497Z
-modified: 2026-11-25T20:53:34.774Z
+modified: 2026-12-20T20:16:36.069Z
 ---
-
-## Everything I write about Human Design comes from _my_ understanding of the system.
-
-I honestly think this is the only way it works: learning the core mechanics can give you a sense of the themes that tend to hold true for everybody, but the _way_ those mechanics play out in any one chart is very individualized. So, when I write about a channel or gate that's defined in my own chart, my perspective is really coming from a combination of factors through my entire definition, and through the context of my own lived experience. The same gate or channel defined in your chart may not feel relatable in the same way, but there will be some kind of shared thread within its broader theme. This is the kind of work that a professional reading with someone looking at your whole chart can help with, but in the end it's always down to **you** to feel when something lands or doesn't.
 
 ### A selection of free resources to explore
 
-I've become very interested in the mechanics and am learning from all sorts of sources: I actually think having multiple sources makes for a much richer experience and greater depth of understanding, which is why I'm not too picky about whether a resource is teaching things in the "official" International Human Design School style.
+I've become very interested in the mechanics of [[Human Design/|Human Design]] and am learning from all sorts of sources: I actually think having multiple sources makes for a much richer experience and greater depth of understanding, which is why I'm not too picky about whether a resource is teaching things in the "official" International Human Design School style.
 
 While I can write all day about my own knowledge (which is always evolving and deepening), I'm not interested in starting yet another HD resource site. If the premise of Human Design piques your interest, you can generate a chart of your own for free just about anywhere as long as you know your exact birth time: most links below will have a chart generator but my suggestion is [bodygraph.io](https://bodygraph.io/?r=2ATPFRF). If you're curious to learn even more, I'm happy to share some of my top picks for gathering **free** info, which in turn can give you an idea of the kinds of paid resources (including personalized chart readings) you might be interested in. See for yourself if any of these speaks to you:
 
@@ -71,3 +67,9 @@ While I can write all day about my own knowledge (which is always evolving and d
 > I ended up consulting the Evolutionary Human Design site a _lot_ in my early learning because I was especially interested in getting a feel for the gates and lines. You can read [blog posts on each line of every gate in the chart](https://evolutionaryhumandesign.com/category/human-design/book-of-lines/) derived from Chetan Parkyn's book, The Book of Lines, which explores the hexagrams of the Chinese I'Ching (which is where the gates come from) and the nuanced way they can be expressed in each of the six line "flavours." Each page also has an embedded Youtube video where Chetan talks about these in a bit more detail to the written version.
 >
 > Overall, what I have mostly gained from studying the gates in this way is a more coherent concept of the six lines and what they're all about: you begin to see how each line has a strong theme that shines through in 64 different ways, and it's really helped me gain an understanding of the lines as they are lived through the Profile of a chart.
+
+---
+
+## Everything I write about Human Design comes from _my_ understanding of the system.
+
+I honestly think this is the only way it works: learning the core mechanics can give you a sense of the themes that tend to hold true for everybody, but the _way_ those mechanics play out in any one chart is very individualized. So, when I write about a channel or gate that's defined in my own chart, my perspective is really coming from a combination of factors through my entire definition, and through the context of my own lived experience. The same gate or channel defined in your chart may not feel relatable in the same way, but there will be some kind of shared thread within its broader theme. This is the kind of work that a professional reading with someone looking at your whole chart can help with, but in the end it's always down to **you** to feel when something lands or doesn't.

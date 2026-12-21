@@ -2,10 +2,10 @@
 publish: true
 permalink: my-HD-chart
 created: 2026-07-20T18:33:55.105Z
-modified: 2026-11-28T20:21:57.577Z
+modified: 2026-12-20T20:13:02.306Z
 ---
 
-I'm happy to share my chart as well as a simple text-based breakdown of everything you see here, though this info probably won't be helpful unless you also have an understanding of Human Design. I may eventually fully expand this page with descriptions of the terms below, or with links to posts about how I personally experience parts of my chart, but I have no immediate plans to do so.
+I'm happy to share my chart as well as a simple text-based breakdown of everything you see here, though this info probably won't be helpful unless you also have [[HD Learning Resources|an understanding of Human Design]]. I may eventually fully expand this page with descriptions of the terms below, or with links to posts about how I personally experience parts of my chart, but I have no immediate plans to do so.
 
 # My Chart
 
@@ -33,7 +33,7 @@ I'm happy to share my chart as well as a simple text-based breakdown of everythi
 #### Channels:
 
 - **10–20:** [[HD Themes in my Childhood Dream#The Focal Point 10–20 Channel of Awakening|Channel of Awakening]]
-- **18–58:** Channel of Judgement
+- **18–58:** [[Recognizing my Splenic Authority#"Does This Have Juice?"|Channel of Judgement]]
 
 #### Defined Centers:
 
