@@ -2,7 +2,7 @@
 publish: true
 permalink: deconstruction-and-disengagement-1
 created: 2026-10-13T03:09:27.263Z
-modified: 2026-12-21T17:50:20.309Z
+modified: 2026-12-21T17:53:25.143Z
 ---
 
 # Unhooking from my learned framework, clearing room for reconnection to my own process
@@ -51,6 +51,7 @@ modified: 2026-12-21T17:50:20.309Z
 ## A Reflective Interlude
 
 > [!question] Questioning timing:
+>
 > ![[Why Now#Why Now?]]
 
 ---
