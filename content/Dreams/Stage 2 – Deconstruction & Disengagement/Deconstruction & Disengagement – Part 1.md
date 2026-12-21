@@ -2,7 +2,7 @@
 publish: true
 permalink: deconstruction-and-disengagement-1
 created: 2026-10-13T03:09:27.263Z
-modified: 2026-12-21T17:59:36.791Z
+modified: 2026-12-21T18:20:20.226Z
 ---
 
 # Unhooking from my learned framework, clearing room for reconnection to my own process
@@ -62,36 +62,35 @@ So, why now? Because this is when I became ready.
 
 ---
 
-### Receptivity Through Softening
-
-Reading through all of these dreams much later, I've found myself reflecting on many different moments of insight I've experienced over the past several years which I can now see were important in progressively shaping my receptivity for the reintegration process itself.
-
-> [!example] A sampling of insights, chronologically:
+> [!important] Receptivity Through Softening
+> Reading through all of these dreams much later, I've found myself reflecting on many different moments of insight I've experienced over the past several years which I can now see were important in progressively shaping my receptivity for the reintegration process itself.
 >
-> #### Embracing Objectivity as a Grounding Practice
->
-> 🍦 **[[It's Just Ice Cream]] (June 2022):**
-> a softening of seriousness; a reality check
->
-> ☯️ **[[Why Not Both|Why Not Both?]] (March 2024):**
-> a softening of judgement; two things can be true at once
->
-> ---
->
-> #### Loosening Control to Connect With Intuition
->
-> 🌌 **[[Full Stop]] (December 2024):**
-> a softening of control; intuition can be heard in the absence of noise
->
-> ✨ **[[Recognizing my Splenic Authority|Does This Have Juice?]] (July 2025):**
-> a softening of consistency; recognizing my [[My Human Design Chart#Inner Authority Discovering Human Design Splenic Authority Splenic|splenic authority]]
->
-> ---
->
-> #### Injecting Levity into Life Lessons to Embody Their Simplicity
->
-> 🍄‍🟫 **[[Full Moon Reflection]] (September 2025):**
-> a softening of my past lessons; joy as an ever-present undercurrent to life
+> > [!example] A sampling of insights, chronologically:
+> >
+> > #### Embracing Objectivity as a Grounding Practice
+> >
+> > 🍦 **[[It's Just Ice Cream]] (June 2022):**
+> > a softening of seriousness; a reality check
+> >
+> > ☯️ **[[Why Not Both|Why Not Both?]] (March 2024):**
+> > a softening of judgement; two things can be true at once
+> >
+> > ---
+> >
+> > #### Loosening Control to Connect With Intuition
+> >
+> > 🌌 **[[Full Stop]] (December 2024):**
+> > a softening of control; intuition can be heard in the absence of noise
+> >
+> > ✨ **[[Recognizing my Splenic Authority|Does This Have Juice?]] (July 2025):**
+> > a softening of consistency; recognizing my [[My Human Design Chart#Inner Authority Discovering Human Design Splenic Authority Splenic|splenic authority]]
+> >
+> > ---
+> >
+> > #### Injecting Levity into Life Lessons to Embody Their Simplicity
+> >
+> > 🍄‍🟫 **[[Full Moon Reflection]] (September 2025):**
+> > a softening of my past lessons; joy as an ever-present undercurrent to life
 
 ---
 
