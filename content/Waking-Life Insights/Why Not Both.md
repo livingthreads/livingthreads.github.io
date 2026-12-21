@@ -2,7 +2,7 @@
 publish: true
 permalink: why-not-both
 created: 2026-11-10T19:20:47.901Z
-modified: 2026-12-20T20:44:08.264Z
+modified: 2026-12-21T18:11:10.579Z
 ---
 
 One of the more far-reaching insights I've had came to me unexpectedly in early 2024, after re-reading Life of Pi by Yann Martel for the first time since I was a teen.
@@ -25,7 +25,7 @@ At its core, what "why not both" does for me is lets me pause and consider thing
 
 ---
 
-Most notably in the context of this project and the question of "[[Why Now]]," "why not both" is a concept that, over time, primed me for my reintegration process as an expression of wholeness rather than simply one of healing:
+Most notably in the context of this project and the question of "[[Deconstruction & Disengagement – Part 1#Why Now?|why now]]," "why not both" is a concept that, over time, primed me for my reintegration process as an expression of wholeness rather than simply one of healing:
 
 **I can have adapted protective strategies that inhibited natural movement through life**
 

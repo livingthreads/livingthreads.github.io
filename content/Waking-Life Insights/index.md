@@ -2,7 +2,7 @@
 publish: true
 permalink: waking-life-insights
 created: 2026-12-20T00:38:14.143Z
-modified: 2026-12-21T17:13:49.970Z
+modified: 2026-12-21T18:00:56.299Z
 ---
 
 Something I notice as I read through the dreams collected here is that right from the start, even in the early shock phase when the realization took hold that [[Realization & Shock#"Wait... have I been cut off from my own natural way of being since I was a kid?"|I was operating from a set of rules that weren't my own]], _I never saw my own journey as invalid_.
@@ -17,7 +17,7 @@ While there are many tender moments of gently letting things go, there are just 
 
 ### Clarity as a product of reflection over time
 
-I'd like to share [[Why Now|my reflections on these waking-life insights]] that brought me to a place where I was receptive enough for this dream journey to take hold, but I have one final note before I begin:
+I'd like to share [[Deconstruction & Disengagement – Part 1#Why Now?|my reflections on these waking-life insights]] that brought me to a place where I was receptive enough for this dream journey to take hold, but I have one final note before I begin:
 
 These reflections have been written months after I had the last dream in the series, which is to say _after_ my internal world did all its most dramatic shifting.
 

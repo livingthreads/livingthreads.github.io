@@ -2,7 +2,7 @@
 publish: true
 permalink: full-moon-reflection
 created: 2026-12-19T05:23:45.689Z
-modified: 2026-12-21T17:31:01.909Z
+modified: 2026-12-21T18:00:24.889Z
 ---
 
 After discovering Human Design during my [[Full Stop]], my 2025 was a year filled with curiosity, constant learning, and private experimentation. It's like once I applied [[Why Not Both|"why not both"]] to the [[Human Design/|premise of Human Design itself]], effectively releasing a need to "believe" in it in order to find it fascinating, I became open to playing with a lot of concepts to which I might otherwise have stayed very resistant (even if I wasn't quite comfortable sharing those curiosities yet).
@@ -26,7 +26,7 @@ _"My lessons: presence. depth of emotions. joy underneath it all. awe and levity
 
 ### Did this experience prime me for my [[Realization & Shock|major internal shift]]?
 
-Later, as I explored the question of [[Why Now|"why now,"]] it occurred to me that this psilocybin experience might have played a big role. My reflection of the night having been a preview of what it would be like to fully embody the entirety of my design was the real clue, and I began to wonder: was my experience a slightly enhanced version of what my life could feel like after fully integrating the wound of my childhood dream?
+Later, as I explored the question of [[Deconstruction & Disengagement – Part 1#Why Now?|"why now,"]] it occurred to me that this psilocybin experience might have played a big role. My reflection of the night having been a preview of what it would be like to fully embody the entirety of my design was the real clue, and I began to wonder: was my experience a slightly enhanced version of what my life could feel like after fully integrating the wound of my childhood dream?
 
 I shared this reflection with the Human Design Companion AI and it suggested that yes, my experience sounded like an example of the learned patterns of my mind going quiet for long enough for my body to lead. It also went on to answer a question I hadn't explicitly asked, but had been wondering about:
 
@@ -45,4 +45,4 @@ I shared this reflection with the Human Design Companion AI and it suggested tha
 > Without the first, the second would have been too devastating.
 > Without the second, the first would remain inaccessible.
 
-This suggestion rang true. I know from experience that there's a difference between being able to see a block and being truly ready to release it: rushing the process often digs its hooks in deeper before it loosens again. This isn't necessarily a bad thing, but it is a contributor to a lived experience of learning in ever-deepening cycles, which can be frustrating _if_ you trick yourself into believing that life is something you're supposed to definitively figure out. One thing I have learned, over many such cycles, is that even the most life-altering insights are just stepping stones to the next. I also have learned that [[Why Now|insight only sticks when you're lined up just right]]: all it takes is patience.
+This suggestion rang true. I know from experience that there's a difference between being able to see a block and being truly ready to release it: rushing the process often digs its hooks in deeper before it loosens again. This isn't necessarily a bad thing, but it is a contributor to a lived experience of learning in ever-deepening cycles, which can be frustrating _if_ you trick yourself into believing that life is something you're supposed to definitively figure out. One thing I have learned, over many such cycles, is that even the most life-altering insights are just stepping stones to the next. I also have learned that [[Deconstruction & Disengagement – Part 1#Why Now?|insight only sticks when you're lined up just right]]: all it takes is patience.
