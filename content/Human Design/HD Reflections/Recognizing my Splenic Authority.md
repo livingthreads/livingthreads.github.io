@@ -2,10 +2,10 @@
 publish: true
 permalink: does-this-have-juice
 created: 2026-11-10T19:19:11.808Z
-modified: 2026-12-20T21:52:30.366Z
+modified: 2026-12-22T04:06:18.108Z
 ---
 
-Newcomers to Human Design are encouraged to only really focus on the most fundamental parts of their chart: Type, Strategy, Authority, and perhaps Profile. When I discovered Human Design, [[My Human Design Chart|my chart]] told me that my authority (used for decision-making) was Splenic, which is quick, intuitive, and embodied – frankly, a bit of mystery to me. The often-repeated instruction of "listen to your Strategy and Authority" was flagged in my mind as being important somehow, but still personally out of reach. The trouble was that I didn't identify with being an intuitive person at all, or even having an idea of what intuition might feel like. Letting bodily intuition make my decisions felt like something I simply didn't know how to do.
+Newcomers to Human Design are encouraged to only really focus on the most fundamental parts of their chart: Type, Strategy, Authority, and perhaps Profile. When I discovered Human Design, [[My Human Design Chart#My Chart|my chart]] told me that my authority (used for decision-making) was Splenic, which is quick, intuitive, and embodied – frankly, a bit of mystery to me. The often-repeated instruction of "listen to your Strategy and Authority" was flagged in my mind as being important somehow, but still personally out of reach. The trouble was that I didn't identify with being an intuitive person at all, or even having an idea of what intuition might feel like. Letting bodily intuition make my decisions felt like something I simply didn't know how to do.
 
 Across a variety of learning resources, descriptions of Splenic authority usually came down to the same almost generic set of clues:
 
@@ -38,9 +38,11 @@ While stepping away can look like changing course entirely (for example, ending 
 The "does this have juice" revelation, for me, has been key in understanding something that I hadn't let myself acknowledge before: **the biggest gift I can give myself is the freedom to change my mind**. When I stop trying to decide in advance what my day should look like, who I should spend my time with, the outcome of any given activity, or where my life is even heading, I'm _not_ wasting my life; I'm lifting off the enormous weight of pressure to _become_ someone and am connecting to the truth of who I am right now. For me, it's the ultimate expression of self-respect.
 
 Recently, at the time of writing, I encountered a quotation from Ralph Waldo Emerson's essay, "Self-Reliance", within an episode of the excellent Apple TV show Dark Matter:
+
 _"The voyage of the best ship is a zigzag line of a hundred tacks. See the line from a sufficient distance, and it straightens itself to the average tendency. Your genuine action will explain itself, and will explain your other genuine actions. Your conformity explains nothing."_
 
 The character in the episode went on to contextualize this quotation in a way that touched something intensely personal for me and which, as I write this, feels especially relevant:
+
 _"It means stop seeing the journey you're in as a phase. Look more broadly, see the bigger picture. Life takes you here and there, and it can feel all random and tragic, insane. And then one day it's like, "Wow. I was always coming here." And if you made the choices that brought you here genuinely, you'll be at peace with where you end up."_
 \- Laurel, Dark Matter S2E8 "The Basic Oneness of Everything"
 

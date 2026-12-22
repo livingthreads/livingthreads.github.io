@@ -2,12 +2,14 @@
 publish: true
 permalink: full-moon-reflection
 created: 2026-12-19T05:23:45.689Z
-modified: 2026-12-21T18:00:24.889Z
+modified: 2026-12-22T04:03:32.065Z
 ---
 
 After discovering Human Design during my [[Full Stop]], my 2025 was a year filled with curiosity, constant learning, and private experimentation. It's like once I applied [[Why Not Both|"why not both"]] to the [[Human Design/|premise of Human Design itself]], effectively releasing a need to "believe" in it in order to find it fascinating, I became open to playing with a lot of concepts to which I might otherwise have stayed very resistant (even if I wasn't quite comfortable sharing those curiosities yet).
 
-One such experiment combined several interests I had been dabbling in: I added a companion practice of Tarot-assisted reflections during the full and new moon phases to a monthly self-care check-in focused around [[My Human Design Chart#Type Projector|Projector strategy]] that I'd been doing, using my existing familiarity with [Obsidian](https://obsidian.md/) to create simple templates for reflective journalling. I had never really been interested in Tarot (or the symbolic nature of moon phases) before this, but I really took to it: using cards in a reflective practice is an unbelievably effective way to explore concepts from new angles and to bring buried inner truths to the surface for consideration. I carried out this practice for about six months before it stopped feeling alive for me and, even though it didn't go quite the way I expected, I accidentally managed to plan myself a pretty great send-off.
+One such experiment combined several interests I had been dabbling in: I added a companion practice of Tarot-assisted reflections during the full and new moon phases to a monthly self-care check-in focused around [[My Human Design Chart#Type Projector|Projector strategy]] that I'd been doing, using my existing familiarity with [Obsidian](https://obsidian.md/) to create simple templates for reflective journalling. I had never really been interested in Tarot (or the symbolic nature of moon phases) before this, but I really took to it: using cards in a reflective practice is an unbelievably effective way to explore concepts from new angles and to bring buried inner truths to the surface for consideration.
+
+I carried out this practice for about six months before it stopped feeling alive for me and, even though it didn't go quite the way I expected, I accidentally managed to plan myself a pretty great send-off.
 
 ---
 
@@ -45,4 +47,6 @@ I shared this reflection with the Human Design Companion AI and it suggested tha
 > Without the first, the second would have been too devastating.
 > Without the second, the first would remain inaccessible.
 
-This suggestion rang true. I know from experience that there's a difference between being able to see a block and being truly ready to release it: rushing the process often digs its hooks in deeper before it loosens again. This isn't necessarily a bad thing, but it is a contributor to a lived experience of learning in ever-deepening cycles, which can be frustrating _if_ you trick yourself into believing that life is something you're supposed to definitively figure out. One thing I have learned, over many such cycles, is that even the most life-altering insights are just stepping stones to the next. I also have learned that [[Deconstruction & Disengagement – Part 1#Why Now?|insight only sticks when you're lined up just right]]: all it takes is patience.
+This suggestion rang true. I know from experience that there's a difference between being able to see a block and being truly ready to release it: rushing the process often digs its hooks in deeper before it loosens again. This isn't necessarily a bad thing, but it is a contributor to a lived experience of learning in ever-deepening cycles, which can be frustrating _if_ you trick yourself into believing that life is something you're supposed to definitively figure out.
+
+One thing I have learned, over many such cycles, is that even the most life-altering insights are just stepping stones to the next. I also have learned that [[Deconstruction & Disengagement – Part 1#Why Now?|insight only sticks when you're lined up just right]]: all it takes is patience.

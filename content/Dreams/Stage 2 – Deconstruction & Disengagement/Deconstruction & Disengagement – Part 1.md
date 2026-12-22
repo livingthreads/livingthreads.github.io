@@ -2,7 +2,7 @@
 publish: true
 permalink: deconstruction-and-disengagement-1
 created: 2026-10-13T03:09:27.263Z
-modified: 2026-12-21T18:20:20.226Z
+modified: 2026-12-22T04:16:00.100Z
 ---
 
 # Unhooking from my learned framework, clearing room for reconnection to my own process
@@ -59,8 +59,6 @@ I'd known about the dream since childhood, and had even consciously (though sepa
 I think the answer to the big question can be found across a collection of waking-life events and the way they each served to alter my perspective in a meaningful and lasting way.
 
 So, why now? Because this is when I became ready.
-
----
 
 > [!important] Receptivity Through Softening
 > Reading through all of these dreams much later, I've found myself reflecting on many different moments of insight I've experienced over the past several years which I can now see were important in progressively shaping my receptivity for the reintegration process itself.
@@ -129,7 +127,7 @@ So, why now? Because this is when I became ready.
 > - Tapping the chrysalis was just a test, and that test simply revealed that it needed more time. The caterpillar went back inside to resume its metamorphosis.
 > - Being immediately distracted from trying to fix the chrysalis actually acted as a protective move to stop me interfering with its natural process, much in the way I was worried my cat might have done.
 >
-> I understood pretty quickly the waking-life event that had prompted this dream. A friend had contacted me the day before and we had an interaction where I had the opportunity to assert my boundaries around something with my newfound "open-door energy." It felt good and empowering to do, but right after our conversation (which by all accounts went fine), I had a sharp moment of doubt: what if the boundary I was trying to hold, as valid as it felt, was actually me letting discomfort around an issue keep me in "closed-door" territory?
+> I understood pretty quickly the waking-life event that had prompted this dream. A friend had contacted me the day before and we had an interaction where I had the opportunity to assert my boundaries around something with my newfound "[[Door Dreams and Speaking Up|open-door energy]]." It felt good and empowering to do, but right after our conversation (which by all accounts went fine), I had a sharp moment of doubt: what if the boundary I was trying to hold, as valid as it felt, was actually me letting discomfort around an issue keep me in "closed-door" territory?
 >
 > What wasn't immediately obvious to me was that I was at a vulnerable stage of recalibration, and I was really only seeing the extremes (open door/total permeability = good; closed door/protective hypervigilance = bad) when the truth of self-authority (and really, of all things) is actually more complex – more on that in the dreams to come.
 >
@@ -219,7 +217,7 @@ While this stage of deconstruction and disengagement did continue for some time,
 > [!note] A short excerpt from my daily diary, 26 December 2025
 > _"I'm probably going to stop tracking my dreams as much. I really do feel different, less cluttered in my brain, more interested in my own stuff instead of myself through the lens of other people. It's pretty cool!"_
 
-While I did end up taking a break from dream interpretation, I still continued my morning practice of recording my dreams. Part 2 is a sampling of some of these, interpreted for the first time from my much further-removed perspective. I found it fascinating to be able to see the shape of my inner world continuing to evolve, even without being monitored in real time: a reminder that we are all growing and changing under the surface at any given moment.
+While I did end up taking a break from dream interpretation, I still continued my morning practice of recording my dreams. The upcoming Part 2 is a sampling of some of these, interpreted for the first time from my much further-removed perspective. I found it fascinating to be able to see the shape of my inner world continuing to evolve, even without being monitored in real time: a reminder that we are all growing and changing under the surface at any given moment.
 
 ---
 
